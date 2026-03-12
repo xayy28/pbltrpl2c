@@ -1,0 +1,1 @@
+print("Home latiihan pbl trpl 2c")
